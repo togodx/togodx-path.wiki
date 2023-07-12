@@ -1,5 +1,8 @@
 * GlyTouCan => PDB の直リンクは、現状無理な気がする。
 
+## 2023-07
+(Modification for `hp_phenotype`)
+
 ## 2023-06-07
 (Modification for `glytoucan`)
 
